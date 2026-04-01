@@ -17,19 +17,19 @@
   },
   "dependencies": {
     "@payloadcms/db-mongodb": "3.0.0-beta.106",
-    "@payloadcms/next": "3.0.0-beta.106",
+    "@payloadcms/next": "3.78.0",
     "@payloadcms/richtext-lexical": "3.0.0-beta.106",
     "@payloadcms/ui": "3.0.0-beta.106",
     "cross-env": "^7.0.3",
     "dotenv": "^8.2.0",
     "graphql": "^16.9.0",
-    "next": "15.0.0-canary.160",
-    "payload": "3.0.0-beta.106",
+    "next": "15.5.14",
+    "payload": "3.79.1",
     "react": "19.0.0-rc-5dcb0097-20240918",
     "react-dom": "19.0.0-rc-5dcb0097-20240918"
   },
   "devDependencies": {
-    "@payloadcms/graphql": "3.0.0-beta.106",
+    "@payloadcms/graphql": "3.81.0",
     "@types/react": "npm:types-react@19.0.0-beta.2",
     "@types/react-dom": "npm:types-react-dom@19.0.0-beta.2",
     "eslint": "^8.57.0",
