@@ -82,7 +82,7 @@
     "ts-essentials": "10.0.3",
     "typescript": "5.6.3",
     "uploadthing": "^6.10.1",
-    "uuid": "10.0.0"
+    "uuid": "14.0.0"
   },
   "overrides": {
     "@types/react": "npm:types-react@19.0.0-rc.1",
